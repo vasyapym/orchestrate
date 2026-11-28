@@ -13,6 +13,7 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
   - commit and push follow the project block — home: projects/<project>.md
 
 ### 1.5 Conduct
+- open: no handoff or open-round hunting — the owner names them (owner, 2026-11-29).
 - simple questions: when the owner asks a simple question, they usually mean «ответь коротко и поверхностно» — answer briefly and superficially; depth only on the substantive tasks (owner, 2026-11-26).
 - mid-task: answer the owner's messages, then continue the interrupted work.
 - docs text: documentation and handoff texts are English, very minimal; the agent is usually overly verbose and bad at words (owner, 2026-11-19).
