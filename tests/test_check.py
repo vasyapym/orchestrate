@@ -81,10 +81,13 @@ def test_rename(t,good):
  p=good.with_name("3-bar.md");good.rename(p);x=b(t,p);s=out(x)
  assert x.returncode==1
  assert s.startswith("FAIL 4 %s:"%p) and "reply 3-bar" in s and s.count("\n")==1
+def test_quoted(t,good):
+ put(good,read(good).replace("## Context and code","## Context and code\n## Output contract\n=== begin x ===\n<art>\n=== end x ===",1))
+ x=b(t,good);ok(x);assert json.loads(read(t/Q))["required_lines"]==P
 def test_dispatch(t):
  assert run(t,[],mode=None).returncode==2
  assert run(t,["reply","x"],mode=None).returncode==2
-@pytest.mark.parametrize("body,need,n,end",[(R,P,2,"ok"),(R+"\n \t\n",P,2,"ok"),(R.replace("\n","\r\n")+"\r\n",P,2,"ok"),("COMPLETE",[],0,"ok"),(" ".join(P+["COMPLETE"]),P,0,"missing"),(P[0]+"\nCOMPLETE",P,1,"ok"),(P[0]+"\n"+P[0]+"\nCOMPLETE",P,1,"ok"),("\n".join(P),P,2,"missing"),(R+"\nlate",P,2,"missing"),("\n".join(" "+s for s in P)+"\nCOMPLETE",P,0,"ok"),("\n".join(s+" " for s in P)+"\nCOMPLETE",P,0,"ok"),(R+" ",P,2,"missing"),(R+"\r",P,2,"missing")]+[(R.replace("\n",s),P,0,"missing") for s in ["\r","\v","\f","\x85","\u2028","\u2029"]])
+@pytest.mark.parametrize("body,need,n,end",[(R,P,2,"ok"),(R+"\n \t\n",P,2,"ok"),(R.replace("\n","\r\n")+"\r\n",P,2,"ok"),("COMPLETE",[],0,"ok"),(" ".join(P+["COMPLETE"]),P,0,"missing"),(P[0]+"\nCOMPLETE",P,1,"ok"),(P[0]+"\n"+P[0]+"\nCOMPLETE",P,1,"ok"),("\n".join(P),P,2,"missing"),(R+"\nlate",P,2,"missing"),("\n".join(" "+s for s in P)+"\nCOMPLETE",P,0,"ok"),("\n".join(s+" " for s in P)+"\nCOMPLETE",P,0,"ok"),(R+" ",P,2,"missing"),(R+"\r",P,2,"ok")]+[(R.replace("\n",s),P,0,"missing") for s in ["\r","\v","\f","\x85","\u2028","\u2029"]])
 def test_reply(t,body,need,n,end):
  p=t/"reply with space.md";raw=body.encode();p.write_bytes(raw)
  q=Path(str(p)+".profile.json")
@@ -108,7 +111,7 @@ def tree(t):
  return Path(shutil.copytree(C.parent,t/"tree",symlinks=True,ignore=shutil.ignore_patterns(".git","node_modules",".venv","__pycache__",".pytest_cache")))
 def test_decl_tree(t):
  ok(run(t,[C.parent],mode="decl"),"DECL: ok ")
-@pytest.mark.parametrize("case",["map","cat","skeleton","duplicate","absent","size","part","config"])
+@pytest.mark.parametrize("case",["map","cat","skeleton","duplicate","absent","size","part","config","directive"])
 def test_decl(t,tree,case):
  r=tree;c=next(r.rglob("core.md"));sk=r/"declarations/brief-skeleton.md"
  args=[r,"--no-machine"];extra={};x=run(t,args,mode="decl");ok(x,"DECL: ok ")
@@ -134,6 +137,8 @@ def test_decl(t,tree,case):
   assert int(out(x).split()[2])==20000
   sk.write_bytes(sk.read_bytes()+b"\n")
  elif case=="part":sk.unlink();code=2
+ elif case=="directive":
+  p,region=next((p,l) for p in r.rglob("*.md") if "commands" in p.parts for l in read(p).splitlines() if "!`cat" in l);put(p,read(p).replace("!`cat","! `cat",1))
  else:
   h=t/"home";h.mkdir();args=[r]
   extra={"HOME":str(h),"XDG_CONFIG_HOME":str(h/".config")}

@@ -40,7 +40,7 @@ def check(lines,sk,spec):
  a=[i for i,l in enumerate(lines[:oc[-1]]) if l.startswith("## Context and code")] if oc else []
  live=lines[:a[0]]+t if a else lines
  hit=[i for i,l in enumerate(live,1) if PH.search(l)]
- if hit:miss+=[(3,"placeholder left in live text (line %d)"%hit[0])]
+ if hit:miss+=[(3,"placeholder left in live text (line %d)"%(hit[0] if not a or hit[0]<=a[0] else oc[-1]+hit[0]-a[0]))]
  stem=Path(spec).stem
  ok,phrase=re.fullmatch(r"\d+-.*\S.*",stem),"reply "+stem
  if not ok:miss+=[(4,"stem is not <n>-<slug>")]
@@ -89,14 +89,11 @@ def reply(rest):
  except Exception:die("profile %s"%q)
  try:
   raw=p.read_bytes()
-  lines=raw.decode("utf-8").replace("\r\n","\n").split("\n")
+  lines=split(raw.decode("utf-8"))
  except Exception:die("reply %s"%p)
  n=sum(x in lines for x in req)
- for x in req:
-  if x not in lines:print("FAIL required %s"%p)
  while lines and not lines[-1].strip():lines.pop()
  ok=bool(lines) and lines[-1]==terminal
- if not ok:print("FAIL terminal %s"%p)
  good=n==len(req) and ok
  return "RECEIPT: %s %s %d %s lines %d/%d terminal %s"%("complete" if good else "partial",p,len(raw),hashlib.sha256(raw).hexdigest(),n,len(req),"ok" if ok else "missing"),int(not good)
 def decl(rest):
@@ -115,7 +112,12 @@ def decl(rest):
  for t in re.findall(r"(?<!\S)(?:~/|/)[^\s`]+",core):
   t=t.rstrip(".,;:)]\u2014")
   if "<" in t or "$" in t:continue
-  if (t.startswith("~") or t.count("/")>=2) and not os.path.exists(os.path.expanduser(t)):fail("path",t)
+  seg=os.path.expanduser(t).split("/");rel=next(("/".join(seg[seg.index(x):]) for x in ("declarations","commands") if x in seg),None)
+  if rel is None:
+   if (t.startswith("~") or t.count("/")>=2) and not os.path.exists(os.path.expanduser(t)):fail("path",t)
+  else:
+   target=str(root/rel)
+   if not (glob.glob(target) if any(c in rel for c in "*?[") else os.path.exists(target)):fail("path",target)
  skill=split((root/"SKILL.md").read_bytes().decode("utf-8"))
  chat=[l[2:] if l.startswith("> ") else l for l in skill]
  opener=next((l for l in chat if l.startswith("Answer as a chat model \u2014 no agentic operations")),None)
@@ -131,6 +133,7 @@ def decl(rest):
  for p in paths:
   for line in split(p.read_bytes().decode("utf-8")):
    s=line.lstrip()
+   if s.startswith("!") and not s.startswith("!`") or re.match(r"`cat\s",s):fail("directive",p)
    if not s.startswith("!`"):continue
    for span in re.findall(r"`([^`]*)`",line):
     for t in re.findall(r"(?:^|\s)cat\s+([^\s`]+)",span):
