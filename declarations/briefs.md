@@ -19,7 +19,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 - window: the likelier a task runs long, the SHORTER the window: light 10–15 minutes, heavy 6–10; judged per brief (owner, 2026-11-14, after a full diagnosis reply was lost to the creative hard stop).
 
 ### Carriage
-- reply carriage: creative capacities (creative, gentle) ALWAYS carry the artifact between the markers as ONE physical line, every break replaced by the marker character the brief dictates (⏎ has served), decoded mechanically after the cut; a simple ask for a creative, and a one-line artifact loses nothing. ALL capacities now carry artifacts the same ONE-line way (the transport eats line breaks 4/4 — 2026-11-23, the sq-facade round; the owner's word); a normal-text reply is the exception only for trivial asks with nothing to place (owner, 2026-11-14, 2026-11-23).
+- reply carriage: creative capacities (creative, gentle) ALWAYS carry the artifact between the markers as ONE physical line, every break replaced by the marker character the brief dictates (⏎ has served), decoded mechanically after the cut; the ONE physical line travels INSIDE a code fence in the chat — a bare line loses its dunders, angle tokens and bracket expressions to the render-copy cycle (2/2 on 2026-11-28); the fence is transport, not artifact. ALL capacities now carry artifacts the same ONE-line way (the transport eats line breaks 4/4 — 2026-11-23, the sq-facade round; the owner's word); a normal-text reply is the exception only for trivial asks with nothing to place (owner, 2026-11-14, 2026-11-23).
 
 ### Hand-over
 - run check.py brief on the filled brief; quote its two lines (VERDICT, HARVEST) into the hand-over message; note the hand-over time — acquisition scopes its search by it.
