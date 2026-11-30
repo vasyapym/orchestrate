@@ -21,6 +21,7 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
 
 ### 1.7 Session economy (owner, 2026-11-24)
 - Reads: line ranges only, to verify lines a brief quotes; gathering goes to sub-agents.
+- big records and gathers (ROUNDS.md, gather-*.md, and similar): grep or line-range target only, never whole (owner, 2026-11-30).
 - Artifacts over ~80 lines are authored by a sub-agent; the orchestrator verifies law-critical lines only.
 - one worker: the session's gathers/drafts ride ONE persistent sub-agent continued by sessionID; fresh parallel workers only for truly independent reads; findings land in the session folder each rung — a bloated worker swaps to a fresh one at one folder-read's cost (owner, 2026-11-29).
 - Derivation lives in the session folder; the session carries the verdict and the numbers.
