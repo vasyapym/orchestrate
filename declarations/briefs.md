@@ -10,7 +10,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 - no topic anchors: no topic fact lists («topic anchors») in briefs unless the owner asks; a creative reads them as desirable even when they are not instructions (owner, 2026-11-15).
 - facts: gathered by a smaller model (the orchestrator's own tier, below the relay Creative), never trusted at 100%; the author is told to verify; Facts sections stay very minimal, the orchestrator is prone to verbosity (owner, 2026-11-19).
 - exact text never relays: text already on disk (drafted replacements, harvested artifacts) is placed by command from disk; a relay round-trip only re-exposes it to chat transport mangling.
-- placed by position: assembly places quoted text by line ranges read from disk, never by content-matching extraction — a structural pattern can fire inside a quoted block and silently cut it (the brief-1 §11 loss, 2026-11-30); after assembly, verify the block boundaries against the sources before check.py (owner, 2026-11-30).
+- place quoted text by line ranges from disk, never content-extract; verify boundaries before check.py (owner, 2026-11-30).
 - self-contained always: a continuation embeds the adopted decisions verbatim — a fresh chat must work (owner, 2026-11-24).
 - Review briefs embed the reviewed code as generous excerpts — the reviewer reads the code in the brief, not file paths (review.md's law; owner, 2026-11-24).
 - At each stage's moment its skill file is re-read before the brief is composed (the review pass → review.md, a decision → decision.md) (owner, 2026-11-24).
