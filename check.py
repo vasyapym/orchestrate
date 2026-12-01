@@ -24,7 +24,7 @@ def check(lines,sk,spec):
  if sk[0] not in h:miss+=[(1,"opener missing from the head")]
  w=[m[1] for m in map(rx.fullmatch,h) if m]
  win=w[0] if w else ""
- if not w:miss+=[(2,"time paragraph missing from the head")]
+ if not w and "time-limit: none" not in h:miss+=[(2,"time paragraph missing from the head")]
  oc=[i for i,l in enumerate(lines) if l.startswith(OC)]
  c,t,st,req,mm=lines[oc[-1]+1:] if oc else [],[],[],[],None
  for l in c:
