@@ -39,7 +39,7 @@ Three things outrank it:
 
 - **The repository.** A decision whose fact disk refutes falls. Do the nearest thing its stated reason supports and note it; if the division rested on it, reopen.
 - **The loop.** The bounds settled at open, harvest, salvage of artifacts, byte-check, gates, commit authority. The thinker directs the work, not the loop.
-- **The user's word.** A divergence is not applied until the user has answered it: one message carrying the divergence lines cut verbatim, and the round waits. The answer is a settled decision; where the user keeps their line, the plan becomes what the reply said it would — the retired decision and the head that served it become history, labelled with their disposition, the decisions still in force are the only ones carried as instruction, and a head with no usable fallback reopens. A departure you find that the reply did not declare is shown the same way, labelled yours. Nothing else goes back: the rest is told.
+- **The user's word.** A divergence is told in one message carrying the divergence lines cut verbatim, and the round goes on unless they object. The answer is a settled decision; where the user keeps their line, the plan becomes what the reply said it would — the retired decision and the head that served it become history, labelled with their disposition, the decisions still in force are the only ones carried as instruction, and a head with no usable fallback reopens. A departure you find that the reply did not declare is shown the same way, labelled yours. Nothing else goes back: the rest is told.
 
 ## Work the plan
 
