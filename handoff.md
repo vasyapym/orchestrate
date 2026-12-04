@@ -87,6 +87,7 @@ An orchestrate session adds these under Observed, from the folder listings. A pl
 - Choices in force that the declarations file does not hold: who plays each role, who applies changes, the gates, byte-check on or off, any consultation limit and how much of it is spent.
 - Brief folder and last brief number; round folder and round number.
 - Where the loop stands, one of: no brief out; brief `<n>` handed over at `<time>`, reply awaited, in a new chat or continuing `<m>`; reply `<n>` acquired at `<path>`, with the artifacts placed and those not; round closing, at which step.
+- On a round the thinker led: the paths of its replies received so far and of the dispositions note; where a closing has run, its `next` verbatim.
 - Each Iterative thread still open, with its byte count.
 - Byte-check: where the snapshot is, and whether verify has run since the last edit.
 - Stage `<i>` of `<n>` where the work is staged; batches integrated and not committed.

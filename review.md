@@ -14,7 +14,7 @@ Thread budget: the first brief must leave room for a follow-up. A change that ca
 
 The reviewer judges a change against an intent, so the brief holds both — and nothing of your verdict on either.
 
-- **The task as stated** at session open, with the decisions the user settled that bound the change (facts, per the core). The reviewer then knows what the change was meant to do and does not re-raise what was decided.
+- **The task as stated** at session open, with the decisions the user settled that bound the change (facts, per the core). The reviewer then knows what the change was meant to do and does not re-raise what was decided. On a thinker-led round, the thinker's `read` and the decisions still in force ride here verbatim: they are the intent the change answers.
 - **The change**, rendered by command from a before-state and the after-state, never typed. With byte-checking on it is the book `bytecheck.md` already produces — `verify --format md` over the tree, `delta --format md` over a delivered file — so the reviewer and the record read alike; `--format unified` where the budget is tight. Without byte-checking, the before-state is version control or copies you took before the first edit; holding none, quote the changed files whole, current, and say the before-state is missing — the reviewer then reviews a file, not a change.
 - **Surroundings**: enough of each changed file to see what the new code calls and what calls it — enclosing functions, the signatures it uses, a small file whole. Thorough side, per the core.
 - **The ledger** of earlier passes this round, verbatim, placed after the change so it informs without setting the agenda.

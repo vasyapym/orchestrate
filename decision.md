@@ -1,6 +1,6 @@
 # decision — the decision part of orchestrate
 
-A decision brief asks a specialist how something should be shaped before anything is built on it: a choice of architecture, pattern, data model or concept that neither the repository nor the user has already settled. The specialist recommends, the user decides, and the decision is then a fact every later brief carries. Most tasks never need it: a clear task that fits the code as it stands skips this file. The core's "Write the brief", "Hand it over" and "Take the reply" apply unchanged — opener and closing lines, numbering, reply shape, code by command, salvage-integration. This file adds only what is decision-specific.
+A decision brief asks a specialist how something should be shaped before anything is built on it: a choice of architecture, pattern, data model or concept that neither the repository nor the user has already settled. The specialist recommends, the user decides, and the decision is then a fact every later brief carries. On a round the choice rides in the thinker's brief and is decided there; what stands and what goes back to the user is `thinker.md`'s (owner, 2026-12-04). Run alone, this file is unchanged. Most tasks never need it: a clear task that fits the code as it stands skips this file. The core's "Write the brief", "Hand it over" and "Take the reply" apply unchanged — opener and closing lines, numbering, reply shape, code by command, salvage-integration. This file adds only what is decision-specific.
 
 ## When it runs
 
@@ -13,7 +13,7 @@ In practice: if the implementing brief would have to pick the shape silently, or
 
 Skip it when a precedent in the repository answers the question — follow the precedent; when a size, a timing or a count would settle it — gather that fact first; when the choice is local and one commit undoes it — make it yourself and state it in a line of the report. In doubt, ask the user in one line whether it is worth a relay; do not brief by default. If the user declines the relay, or their consultation limit is spent, the choice is still theirs: put the options as you see them, labelled yours; the answer is a settled decision, per the core.
 
-Later in a session the signals are: a reply assumes a structure the repository does not have, or brings one nobody chose; a fix keeps spreading into files the task never named; two briefs answer the same question differently; a review finding is deferred because it is structural. Then stop composing implementing briefs, bring the batch in hand to a verified state or set it aside, and tell the user why.
+Later in a session the signals are: a reply assumes a structure the repository does not have, or brings one nobody chose; a fix keeps spreading into files the task never named; two briefs answer the same question differently; a review finding is deferred because it is structural. Then stop composing implementing briefs, bring the batch in hand to a verified state or set it aside, and tell the user why. On a round, the question then goes into the opening brief written again (`thinker.md`).
 
 This file decides; it does not tidy. Restructuring code where no choice is pending is not its job; a decision that needs such work names it as a next step. Removing the cause of friction that has already recurred is `correction.md`'s; any choice that work uncovers comes back here.
 
