@@ -22,7 +22,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 ### Carriage
 - code fragments in a reply's prose travel inside code fences (owner, 2026-12-03).
 - reply carriage: creative capacities (creative, gentle) ALWAYS carry the artifact between the markers as ONE physical line, every break replaced by the marker character the brief dictates (⏎ has served), decoded mechanically after the cut; the ONE physical line travels INSIDE a code fence in the chat — a bare line loses its dunders, angle tokens and bracket expressions to the render-copy cycle (2/2 on 2026-11-28); the fence is transport, not artifact. ALL capacities now carry artifacts the same ONE-line way (the transport eats line breaks 4/4 — 2026-11-23, the sq-facade round; the owner's word); a normal-text reply is the exception only for trivial asks with nothing to place (owner, 2026-11-14, 2026-11-23).
-- you.com citation chips (owner, 2026-12-04): Sol/Sonnet eats a bare `[1]` (only [1]; later indices survive; code-block dependence unconfirmed) — briefs to Sol/Sonnet dictate a `[1]` substitute decoded mechanically after the cut; eaten-index repairs are the orchestrator's recorded edits.
+- you.com citation chips (owner, 2026-12-04; amended 2026-12-04, the fenced one-line contract proved clean): Sol/Sonnet ate a bare `[1]` in bare-text pastes only; under the standing one-line-in-a-code-fence contract no substitute is dictated — a specialist's own `[[1]]`-style self-citations are its decorations, ignored at integration, never decoded.
 
 ### Hand-over
 - run check.py brief on the filled brief; quote its two lines (VERDICT, HARVEST) into the hand-over message; note the hand-over time — acquisition scopes its search by it.
