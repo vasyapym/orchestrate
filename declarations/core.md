@@ -33,7 +33,7 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
 - compose: ~/.config/opencode/skills/orchestrate/declarations/briefs.md + roster.md — /o-brief; skeleton copied by command; check.py's two lines into the hand-over
 - reply: ~/.config/opencode/skills/orchestrate/declarations/reply.md — /o-reply
 - job: ~/.config/opencode/skills/orchestrate/declarations/jobs.md ; pulled
-- review, decision, correction, handoff, executor, mailbox, thinker: SKILL.md's own sentences, pulled
+- review, decision, correction, handoff, executor, mailbox, thinker, questions: SKILL.md's own sentences, pulled; questions also inlined by /o-ask
 - the orchestrate repo: no project block; delivery law: jobs.md's skill-repos line (agent commits and pushes always)
 - bytecheck.md: pulled whole only when byte-checking is on or a Harvest rung fails
 - self-rescue: before compose/reply/job without that part in recent messages — read it whole now (paths above); on a round, likewise thinker.md before any brief or reply.

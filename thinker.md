@@ -15,7 +15,7 @@ Between the two it speaks only through its plan; when the plan runs out or break
 
 Gather as for an implementing brief — a short task must be doable from it. The brief carries, labelled per the core:
 
-- **The task in the user's words**, verbatim and whole, with their answers and corrections. Your restatement rides as an assumption or stays out; no division and no solution of yours.
+- **The task in the user's words**, verbatim and whole, with their answers and corrections, and `WISHES.md` whole where `questions.md` ran. Your restatement rides as an assumption or stays out; no division and no solution of yours.
 - **The bounds** settled at open, as facts: who applies and in which trees, gates, byte-checking, consultation limits; the roster lines of the capacities at hand; and that the user carries every relay by hand.
 - **The project as it stands**: its declarations, a tree listing by command, what the task touches whole or in generous excerpts, the decisions already settled, and the last close's `next` when the session holds it or the user names it.
 - **Open questions**, labelled yours. A costly open choice rides here, framed as `decision.md` says; a candidate anyone holds is quoted as a candidate. Where `decision.md` or `correction.md` was read for the task, the brief also carries what that part asks of its brief.
@@ -24,7 +24,7 @@ It asks for these, in this order, so that a cut-off reply keeps its judgment; th
 
 1. `read` — what the user wants, said and unsaid; what the project needs; where the two part. Short.
 2. `divergences` — each place the reply drops, reverses or overrides what the user said in words or has settled, or needs wider bounds: stated / instead / why / what the plan becomes if the user keeps their line. Or the one word none. Completing what the user left unsaid is not a divergence.
-3. `decisions` — numbered: what the round takes as settled, each with its reason in a line and the fact it rests on, if any; a fact the brief did not carry is marked assumed.
+3. `decisions` — numbered: what the round takes as settled, each with its reason in a line and the fact it rests on, if any; a fact the brief did not carry is marked assumed. A decision taken on a guess at what the user wants, where the other answer would change the plan, ends `ask: <the question, in the user's terms> | else: <the other answer> — <what the plan becomes>`; three at most, and never on what `WISHES.md` settles or leaves to the thinker. The ask:'s question names what the user would notice or feel — a user-visible outcome, in the user's terms and the session's language, never a means; means stay in the plan.
 4. One line, `round: deliver` or `round: plan`, then the body.
 
 **Deliver** only when the whole change fits this reply with room to spare and needs nothing the brief lacks (owner, 2026-12-04); in doubt, plan. The body is the artifacts, complete, under the marker pattern the brief dictates.
@@ -39,7 +39,7 @@ Three things outrank it:
 
 - **The repository.** A decision whose fact disk refutes falls. Do the nearest thing its stated reason supports and note it; if the division rested on it, reopen.
 - **The loop.** The bounds settled at open, harvest, salvage of artifacts, byte-check, gates, commit authority. The thinker directs the work, not the loop.
-- **The user's word.** A divergence is told in one message carrying the divergence lines cut verbatim, and the round goes on unless they object. The answer is a settled decision; where the user keeps their line, the plan becomes what the reply said it would — the retired decision and the head that served it become history, labelled with their disposition, the decisions still in force are the only ones carried as instruction, and a head with no usable fallback reopens. A departure you find that the reply did not declare is shown the same way, labelled yours. Nothing else goes back: the rest is told.
+- **The user's word.** A divergence is told in one message carrying the divergence lines cut verbatim, and the round goes on unless they object. The answer is a settled decision; where the user keeps their line, the plan becomes what the reply said it would — the retired decision and the head that served it become history, labelled with their disposition, the decisions still in force are the only ones carried as instruction, and a head with no usable fallback reopens. A departure you find that the reply did not declare is shown the same way, labelled yours. An `ask:` line goes to the user through `questions.md`, as written; answered otherwise, it is handled as a divergence where the user keeps their line. Nothing else goes back: the rest is told.
 
 ## Work the plan
 
