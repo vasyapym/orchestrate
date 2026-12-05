@@ -23,7 +23,7 @@ Restate the task and ask at most one round of questions, covering only what neit
 - which gates (tests, builds, baking and the like) close the round, and whether byte-exact checking precedes them — settled before the first edit, because a snapshot cannot be taken afterwards. If it is on, read `bytecheck.md` now;
 - any consequential blocker without a reasonable default.
 
-On a round, read `questions.md` before asking: where the task leaves room for the user's wishes, its questions ride in that same call, after these — the one kind asked although a default exists (the thinker decides); a task that leaves no such room gets none. It runs again on the user's word (`/o-ask`) and at the turning points it names.
+On a round, read `questions.md` before asking: where the task leaves room for the user's wishes, its questions ride in that same call, after these — the one kind asked although a default exists (the thinker decides); a task that leaves no such room gets none. In its interrogation mode the part goes on in further calls of its own: the one-round limit above binds the opening questions, not these. It runs again on the user's word (`/o-ask`) and at the turning points it names.
 
 Say roughly how long each foreseeable gate will keep the user waiting, or that you cannot tell yet.
 
