@@ -9,3 +9,4 @@ Read every session on the hermitage-3d project, at session open. the source: the
 - spec-estimate conflicts at sub-sitting scale: resolve mechanically, not one relay per flag (owner, 2026-12-06).
 - no «Было/Стало» files: the tree's commits are the record (owner, 2026-12-04).
 - windows: the repo's Ops laws are the Mac reference machine's — here the win64 shell with NO override; the chain needs ZIMNY_BLENDER + the ktx bin on PATH (agent2 dirs, owner, 2026-11-23).
+- the verdict relay: a judge-head whose likely outcome is keep does not get a separate creative brief — its call folds into the owner's sitting; the round's verdict rides the closing brief (owner, 2026-12-07).
