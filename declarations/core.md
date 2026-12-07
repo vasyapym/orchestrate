@@ -15,8 +15,10 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
 ### 1.5 Conduct
 - open: no handoff or open-round hunting — the owner names them (owner, 2026-11-29).
 - simple questions: when the owner asks a simple question, they usually mean «ответь коротко и поверхностно» — answer briefly and superficially; depth only on the substantive tasks (owner, 2026-11-26).
+- relay refinements: the creative may send output + a refined output in one paste (a second full reply or a -/+/~ diff against it); the refined is THE reply, the first recorded as the superseded draft (owner, 2026-12-07).
 - mid-task: answer the owner's messages, then continue the interrupted work.
 - docs text: documentation and handoff texts are English, very minimal; the agent is usually overly verbose and bad at words (owner, 2026-11-19).
+- close: no separate ending round for change-notes — the chat report is the record (owner, 2026-12-07).
 - screenshots: when a round needs the owner's eye on screenshots, build a VERY SIMPLE static HTML page (labeled before/after figures, no build step), serve it locally on a free port (never 4173/4175) and hand over the URL; file paths alone are not enough (owner, 2026-11-16).
 
 ### 1.7 Session economy (owner, 2026-11-24)
