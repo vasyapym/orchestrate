@@ -15,7 +15,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 - Review briefs embed the reviewed code as generous excerpts — the reviewer reads the code in the brief, not file paths (review.md's law; owner, 2026-11-24).
 - At each stage's moment its skill file is re-read before the brief is composed (the review pass → review.md, a decision → decision.md) (owner, 2026-11-24).
 - continuations carry the draw's raw material too — the current state it edits (shipped values with numbers, the parked wording, the touched construction) and the code forms its artifacts price through (the cost model, the row shape, the lever mechanism), quoted from disk; the thread is a fallback, never a source (owner, 2026-11-24).
-- a design rule keyed on geometry carries the geometry's emitted bounds (owner, 2026-12-09 — the ceiling-plate class).
+- a design rule keyed on geometry carries the geometry's emitted bounds (owner, 2026-12-09).
 
 ### Window
 - window: the likelier a task runs long, the SHORTER the window: light 10–15 minutes, heavy 6–10; judged per brief (owner, 2026-11-14, after a full diagnosis reply was lost to the creative hard stop).
