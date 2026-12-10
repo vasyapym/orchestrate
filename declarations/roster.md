@@ -1,5 +1,5 @@
 # orchestrate declarations — roster: the capacities (§1.1). Data, not law: names, windows and caps change here alone.
-Read every session, at session open; inlined by /o-open. the source: the declarations split (DECISION-3, 2026-11-26); DECISION-1 (2026-11-28).
+Read every session, at session open; inlined by /o-open.
 
 ONE output per chat; names change anytime.
 - creative: the owner picks the model per brief; Fable 5.1 max or Fable 5.2 max preferred, Fable 5.5 Opus max less so, high-reasoning variants less often. Complex tasks, architecture, visual decisions. No screenshots — visual evidence travels as descriptions + measured numbers; the owner's eye validates at sittings (owner, 2026-11-24). ONE output per chat — it cannot pause and proceed; a creative round's stages travel INSIDE one reply (owner, 2026-11-24).
