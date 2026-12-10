@@ -1,6 +1,6 @@
 # orchestrate declarations — briefs: the compose part (§1.2). Situation: composing a brief; audience: the relay specialist; caps: roster.md.
-Read before composing a brief; inlined by /o-brief. Before ANY brief: read this file whole, with it open at compose time. Not from memory.
-The source: the declarations split, 2026-11-26 (DECISION-3); DECISION-1 (2026-11-28). The two verbatim brief texts live in declarations/brief-skeleton.md alone.
+Read before composing a brief; inlined by /o-brief. Before ANY brief: read this file whole, with it open at compose time.
+The two verbatim brief texts live in declarations/brief-skeleton.md alone.
 
 First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<slug>.md` by command; fill its `<…>` placeholders; run check.py brief.
 
@@ -23,6 +23,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 ### Carriage
 - code fragments in a reply's prose travel inside code fences (owner, 2026-12-03).
 - reply carriage: creative capacities (creative, gentle) ALWAYS carry the artifact between the markers as ONE physical line, every break replaced by the marker character the brief dictates (⏎ has served), decoded mechanically after the cut; the ONE physical line travels INSIDE a code fence in the chat — a bare line loses its dunders, angle tokens and bracket expressions to the render-copy cycle (2/2 on 2026-11-28); the fence is transport, not artifact. ALL capacities now carry artifacts the same ONE-line way (the transport eats line breaks 4/4 — 2026-11-23, the sq-facade round; the owner's word); a normal-text reply is the exception only for trivial asks with nothing to place (owner, 2026-11-14, 2026-11-23).
+- whole-reply fence: the whole relay answer inside one code fence (owner, 2026-12-10; three bare pastes).
 - you.com citation chips (owner, 2026-12-04; amended 2026-12-04, the fenced one-line contract proved clean): Sol/Sonnet ate a bare `[1]` in bare-text pastes only; under the standing one-line-in-a-code-fence contract no substitute is dictated — a specialist's own `[[1]]`-style self-citations are its decorations, ignored at integration, never decoded.
 
 ### Hand-over
