@@ -13,3 +13,4 @@ Keys read at session open: `briefs` (default brief folder; empty: the skill asks
 - bytecheck: vendored beside the skill (~/.config/opencode/skills/orchestrate/bytecheck.py + extract-reply.py) — run those copies; byte-check standing answer unset (the skill asks per round)
 - byte-check: (unset)
 - rounds: (unset)
+- models catalog pages (20 shown of 38, `next:` continues): never conclude a model absent or pick a subagent model ID from one page — page or search first (owner, 2026-12-11)
