@@ -21,7 +21,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 - window: the likelier a task runs long, the SHORTER the window: light 10–15 minutes, heavy 6–10; judged per brief (owner, 2026-11-14, after a full diagnosis reply was lost to the creative hard stop).
 
 ### Carriage
-- diff-first carriage: when the task edits code the brief carries (a base file under Context), prefer a unified diff against that base — context lines quoted exactly from it; whole-file artifacts for new files, small files, or when the diff saves nothing (owner, 2026-12-12: a two-file relay died on the output ceiling mid-CSS).
+- diff-first carriage: edits to code the brief carries travel as a diff against it, context quoted exactly; whole files only for new/small files or when a diff saves nothing (owner, 2026-12-12: a two-file relay died on the output ceiling).
 - code fragments in a reply's prose travel inside code fences (owner, 2026-12-03).
 - reply carriage: ALL capacities carry the artifact between the markers as ONE physical line, every break replaced by the marker character the brief dictates (⏎ has served), decoded mechanically after the cut; the line travels INSIDE a code fence — a bare line loses dunders, angle tokens and bracket expressions to the render-copy cycle; the fence is transport, not artifact. A normal-text reply is the exception only for trivial asks with nothing to place (owner, 2026-11-14/23; the transport eats line breaks 4/4, 2026-11-23).
 - whole-reply fence: the whole relay answer inside one code fence (owner, 2026-12-10; three bare pastes).
