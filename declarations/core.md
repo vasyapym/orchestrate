@@ -10,6 +10,7 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
   - a reply is harvested by command, never retyped — home: reply.md
   - the first line after a paste is the RECEIPT line — home: reply.md
   - exact text is placed from disk, never retyped into a brief — home: briefs.md
+  - the artifact is a diff against the carried base, never a rewritten whole — home: briefs.md §Carriage
   - commit and push follow the project block — home: projects/<project>.md
 
 ### 1.5 Conduct
