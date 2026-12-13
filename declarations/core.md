@@ -27,7 +27,8 @@ Read every session at open; inlined by /o-open. source: DECISION-1.
 - Reads: line ranges only, to verify lines a brief quotes; gathering goes to sub-agents.
 - big records and gathers (ROUNDS.md, gather-*.md, and similar): grep or line-range target only, never whole (owner, 2026-11-30).
 - Artifacts over ~80 lines are authored by a sub-agent; the orchestrator verifies law-critical lines only.
-- one worker: the session's gathers/drafts ride ONE persistent sub-agent continued by sessionID; fresh parallel workers only for truly independent reads; findings land in the session folder each rung — a bloated worker swaps to a fresh one at one folder-read's cost; the swap rides the owner's word (owner, 2026-11-29, 2026-12-04).
+- one worker: the session's gathers/drafts ride ONE persistent sub-agent continued by sessionID; fresh parallel workers only for truly independent reads; findings land in the session folder each rung — a bloated worker swaps to a fresh one at one folder-read's cost; the swap rides the owner's word (owner, 2026-11-29, 2026-12-04)
+- dead sub-agent: one lost to a transient error (an API limit, a timeout) resumes by its own sessionID first — a fresh spawn only if the resume failed (owner, 2026-12-14: the S3 census's duplicate 7-minute redo).
 - Derivation lives in the session folder; the session carries the verdict and the numbers.
 - Handoff: no hard rule; the orchestrator can't see its own fill — ask the owner when in doubt (owner, 2026-11-26).
 - exception: a declarations part is read whole, never by line range, never through a sub-agent.
