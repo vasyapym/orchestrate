@@ -9,6 +9,6 @@ description: open an orchestrate session — inlines core, roster, the machine b
 
 !`cat ~/.config/opencode/skills/orchestrate/declarations/projects/*.md`
 
-Evals enabled: run `weval orchestrate open` per `~/Documents/workflow-evals/docs/adapters/orchestrate.md` at round start; if disabled, make no further eval calls.
+With `weval` on PATH, always probe at round start: run `weval orchestrate open --session "$OPENCODE_SESSION_ID"` per `~/Documents/workflow-evals/docs/adapters/orchestrate.md` at the round's own existing unique identity path (never a shared brief directory); if disabled, make no further eval calls.
 
 The task: $ARGUMENTS
