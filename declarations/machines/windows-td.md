@@ -12,7 +12,7 @@ Keys read at session open: `briefs` (default brief folder; empty: the skill asks
 - python: PATH `python` is the Store stub (no version, exit 1); use `py` (3.13.13) — e.g. `py check.py ...`; the console echo may mangle non-ASCII in its output (cp866), the files on disk are fine (owner, 2026-11-30).
 - obsidian: `C:\Users\v.argunov\Desktop\TD Vault git\`
 - TD vault direction (owner, 2026-11-25): `Desktop\TD Vault git\` is the vault; `Documents\vasyapym-Vault` is a different local copy, not the target.
-- briefs (any non-TD work): `C:\Users\v.argunov\Desktop\TD Vault git\03-1_projects\briefs` (owner, 2026-11-20). Brief numbering is one lineage across all brief folders.
+- briefs (any non-TD work): `C:\Users\v.argunov\Desktop\TD Vault git\03_briefs` (owner, 2026-11-20; path updated 2026-12-27, was `03-1_projects\briefs`). Brief numbering is one lineage across all brief folders.
 - bytecheck: (unset)
 - byte-check: never. The tool stays off; the salvage-integrate word-exactness diff (fidelity-diff) runs only when a reply's formatting must be rebuilt by hand (flattened paste); the owner can veto per round.
 - byte-check economy (owner, 2026-11-25): advertised counts in generated deliverables are counted from the emitted bytes, never typed (the «41 строка» labels shipped beside 40-line blocks through two generations and a review pass; round-1 CORRECTIONS.md).
