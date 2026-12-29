@@ -6,7 +6,7 @@ There's a <N–M>-minute time limit for you to output your answer — i.e. think
 <one or two sentences; less is better>
 
 ## Facts (observed; a settled decision is a fact too)
-<each with its path or source>
+<minimal — only what the quoted Context does not carry and source disagreements; with path or source; no topic lists>
 
 ## Assumptions (mine; may be wrong — mark or drop)
 <...>

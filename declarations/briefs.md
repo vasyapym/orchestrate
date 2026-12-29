@@ -8,7 +8,7 @@ First act: copy declarations/brief-skeleton.md into the brief folder as `<n>-<sl
 - ownership grant: one short sentence, "we own the codebase, rewrite freely", nothing more; no style lectures to specialists (owner, 2026-11-20).
 - cite, don't paraphrase: when the owner's phrasing is clear, quote it, as phrases, not wholesale copy-paste; awkward paraphrasing only makes it worse (owner, 2026-11-15).
 - no topic anchors: no topic fact lists («topic anchors») in briefs unless the owner asks; a creative reads them as desirable even when they are not instructions (owner, 2026-11-15).
-- facts: gathered by a smaller model (the orchestrator's own tier, below the relay Creative), never trusted at 100%; the author is told to verify; Facts sections stay very minimal, the orchestrator is prone to verbosity (owner, 2026-11-19).
+- facts: gathered by a smaller model (the orchestrator's own tier, below the relay Creative), never trusted at 100%; the author is told to verify; Facts sections stay very minimal, the orchestrator is prone to verbosity (owner, 2026-11-19). Context quotes carry the evidence: the Facts list carries only what the quoted Context does not show and any source disagreement — never a restatement of quoted probes/tables/notes or a technique wish-list (owner, 2026-12-29).
 - exact text never relays: text already on disk (drafted replacements, harvested artifacts) is placed by command from disk; a relay round-trip only re-exposes it to chat transport mangling.
 - place quoted text by line ranges from disk, never content-extract; verify boundaries before check.py (owner, 2026-11-30).
 - self-contained always: a continuation embeds the adopted decisions verbatim — a fresh chat must work (owner, 2026-11-24).
