@@ -164,17 +164,13 @@ def main():
         if len(cl) == 1:
             c = cl[0]
             truncated = '\n'.join(tlines[:c + 1])
-            trailing = tlines[c + 1:]
-            if trailing:
-                tail = '\n'.join(trailing)
-                if truncated + '\n' + tail != region:
-                    die('the sentinel truncation is not lossless')
-            elif truncated != region:
+            tail = '\n'.join(tlines[c + 1:])
+            if truncated + '\n' + tail != region:
                 die('the sentinel truncation is not lossless')
             region = truncated
             pre_repair = region
             report.append('sentinel: %r at region line %d; post-sentinel %d bytes' % (
-                args.sentinel, c, len(tail.encode('utf-8')) if tail is not None else 0))
+                args.sentinel, c, len(tail.encode('utf-8'))))
         else:
             if not args.cut_off:
                 die('whole-line sentinel %r count=%d (need 1), or pass --cut-off' % (
